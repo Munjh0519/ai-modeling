@@ -1,0 +1,45 @@
+{
+  "rows": {
+    "total": 2139,
+    "train": 1283,
+    "valid": 428,
+    "test": 428
+  },
+  "pos_rate": 0.2436,
+  "final_model": "LogisticRegression",
+  "threshold": 0.6049,
+  "valid_confusion": {
+    "tp": 40,
+    "fp": 46,
+    "fn": 64,
+    "tn": 278
+  },
+  "top_features": {
+    "cd40": 0.1259,
+    "preanti": 0.0498,
+    "trt": 0.0311,
+    "symptom": 0.0249,
+    "cd80": 0.0228
+  },
+  "valid": {
+    "precision": 0.4651,
+    "recall": 0.3846,
+    "f1": 0.4211,
+    "auc": 0.7101,
+    "recall_at_k": 0.3846,
+    "precision_at_k": 0.4651,
+    "hits_at_k": 40.0,
+    "lift_at_k": 1.9141
+  },
+  "test": {
+    "precision": 0.5376,
+    "recall": 0.4808,
+    "f1": 0.5076,
+    "auc": 0.7168,
+    "recall_at_k": 0.4519,
+    "precision_at_k": 0.5465,
+    "hits_at_k": 47.0,
+    "lift_at_k": 2.2491
+  },
+  "test_human_rule_recall_at_k": 0.3654
+}
