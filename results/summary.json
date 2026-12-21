@@ -6,6 +6,54 @@
     "test": 428
   },
   "pos_rate": 0.2436,
+  "leak_experiment": {
+    "누수 열 제외(최종)": {
+      "auc": 0.7101,
+      "recall_at_k": 0.3846
+    },
+    "누수 열 포함": {
+      "auc": 0.8925,
+      "recall_at_k": 0.5673
+    }
+  },
+  "cv": {
+    "LogisticRegression": {
+      "cv_auc_mean": 0.6803,
+      "cv_auc_std": 0.0257,
+      "cv_recall@k_mean": 0.3454,
+      "cv_recall@k_std": 0.0608
+    },
+    "DecisionTree": {
+      "cv_auc_mean": 0.6198,
+      "cv_auc_std": 0.0166,
+      "cv_recall@k_mean": 0.3323,
+      "cv_recall@k_std": 0.0162
+    },
+    "RandomForest": {
+      "cv_auc_mean": 0.6668,
+      "cv_auc_std": 0.0197,
+      "cv_recall@k_mean": 0.3293,
+      "cv_recall@k_std": 0.0335
+    },
+    "XGBoost": {
+      "cv_auc_mean": 0.6282,
+      "cv_auc_std": 0.0207,
+      "cv_recall@k_mean": 0.3037,
+      "cv_recall@k_std": 0.0392
+    },
+    "LightGBM": {
+      "cv_auc_mean": 0.6239,
+      "cv_auc_std": 0.0257,
+      "cv_recall@k_mean": 0.3036,
+      "cv_recall@k_std": 0.0484
+    },
+    "사람 규칙": {
+      "cv_auc_mean": 0.6138,
+      "cv_auc_std": NaN,
+      "cv_recall@k_mean": 0.3003,
+      "cv_recall@k_std": NaN
+    }
+  },
   "final_model": "LogisticRegression",
   "threshold": 0.6049,
   "valid_confusion": {
